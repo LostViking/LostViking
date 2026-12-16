@@ -12,7 +12,7 @@ I like tracing problems across systems. If an order disappears between Shopify a
 
 ## What I'm building
 
-### 🎃 Pumpkin Dream
+### 🎃 [Pumpkin Dream](https://github.com/LostViking/pumpkin-dream-showcase)
 
 **Android prototype · Private source**
 
@@ -21,6 +21,8 @@ A child waves at a pumpkin and it waves back. During testing, I noticed that mov
 The app uses CameraX, MediaPipe and a Kotlin plugin to send gesture events to Redot. Camera processing runs on the device.
 
 **Technologies:** Kotlin · GDScript · Android · CameraX · MediaPipe · Redot · Gradle
+
+[View interactive demo and technical case study →](https://github.com/LostViking/pumpkin-dream-showcase)
 
 ---
 
