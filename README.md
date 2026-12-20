@@ -26,6 +26,22 @@ The app uses CameraX, MediaPipe and a Kotlin plugin to send gesture events to Re
 
 ---
 
+### 🎆 [Boom Boom Sky](https://github.com/LostViking/boom-boom-sky-showcase)
+
+**Playable Android prototype · Private source**
+
+An interactive fireworks game with 15 firework varieties, animated mythical creatures, a reactive moon and a persistent discovery journal.
+
+During a school Christmas event, children instinctively launched fireworks with multiple fingers and began experimenting with patterns and timing.
+
+Early testing exposed a shared resource limit that caused taps to go unanswered. I directed a redesign with independent rocket, explosion and audio budgets, adaptive rendering quality and lightweight visual feedback under load. Subsequent refinements combined automated stress tests, deterministic discovery simulations and physical Android playtesting.
+
+**Technologies:** GDScript · Redot · Android · GPU Particle Shaders · Procedural Audio · Automated Testing
+
+[View gameplay and technical case study →](https://github.com/LostViking/boom-boom-sky-showcase)
+
+---
+
 ### ❄️ [Ice Kings of Io](https://github.com/LostViking/ice-kings-of-io-public)
 
 **Playable prototype · Public source**
